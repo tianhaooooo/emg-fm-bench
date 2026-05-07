@@ -1,0 +1,29 @@
+# Core deep learning
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Data & evaluation
+numpy>=1.23.5
+pandas>=1.5.3
+scikit-learn>=1.2.2
+scipy>=1.10.1
+
+# Foundation models
+momentfm>=1.0.0
+transformers>=4.33.3       # PatchTST (ibm/patchtst-etth1-forecasting)
+huggingface-hub>=0.21.2
+
+# Lag-Llama
+gluonts[torch]<=0.14.4
+
+# UniTS
+einops>=0.4.0
+tqdm>=4.64.1
+pyyaml
+
+# Optional: experiment tracking
+# wandb
+
+# Optional: notebooks
+# ipykernel
+# matplotlib

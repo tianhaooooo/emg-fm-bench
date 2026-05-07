@@ -1,0 +1,37 @@
+# ============================================================
+# MOMENT Evaluation Configuration
+# ============================================================
+
+# Data pre-processing
+downsample_ratio: 4
+normalization: 'min_max'
+
+# Evaluation method
+methodology: 'leave_one_out'
+
+# Data paths (set relative to your working directory)
+dataset_path: 'dataset/final_datasets'
+resample: True
+resample_num: 1000
+
+# Model selection
+# Options: AutonLab/MOMENT-1-large | AutonLab/MOMENT-1-base | AutonLab/MOMENT-1-small
+model_path: 'AutonLab/MOMENT-1-base'
+
+# Task configuration
+task_name: 'classification'
+n_channels: 10
+num_class: 49
+freeze_encoder: False
+freeze_embedder: False
+
+# Training hyperparameters
+dropout: 0.2
+lr: 0.0001
+num_epochs: 13
+output_dir: 'results/moment'
+weight_decay: 0.001
+batch_size: 64
+scheduler_step_size: 20
+scheduler_gamma: 0.9
+save_model: True
